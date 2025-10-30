@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Solve 2x + 5 = 17.",
+    "answer": "x = 6"
+  },
+  {
+    "question": "Compute the derivative of f(x)=3x^2+4x-7.",
+    "answer": "f'(x) = 6x + 4"
+  },
+  {
+    "question": "Compute the definite integral I = ∫0^{π/2} ln(sin x) dx.",
+    "answer": "I = -π/2 * ln(2)"
+  }
+]

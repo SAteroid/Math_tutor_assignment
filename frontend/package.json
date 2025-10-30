@@ -1,0 +1,16 @@
+{
+  "name": "math-agent-frontend",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "vite --strictPort --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --strictPort --port 4173"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
